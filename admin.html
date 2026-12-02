@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
+<html lang="en"><head>
         <script src="admin-guard.js"></script>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Admin Dashboard</title>
         <link rel="stylesheet" href="hoda.css">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="responsive.css">
     </head>
     <body class="admin">
 
@@ -33,6 +33,7 @@
       <nav aria-label="Primary Navigation" class="nav-links">
         <a href="index.html" class="nav-link active">Home</a>
         <a href="course-list.html" class="nav-link">Course List</a>
+        <a href="course-details.html" class="nav-link">Course Details</a>
         <a href="student-dashboard.html" class="nav-link">Student Dashboard</a>
         <a href="admin.html" class="nav-link">Admin</a>
       </nav>
@@ -158,7 +159,7 @@
                             <td>3</td>
                             <td>Dr. Mona Adel</td>
                             <td>Mon/Wed 10:30 - 12:00</td>
-                            <td>None</td>
+                            <td>CS101</td>
                             <td>
                                 <button type="button" class="edit"><svg class="ico" viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg>Update</button>
                                 <button type="button" class="delete"><svg class="ico" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>Delete</button>
@@ -182,7 +183,7 @@
                             <td>3</td>
                             <td>Dr. Karim Nabil</td>
                             <td>Mon/Wed 10:30 - 12:00</td>
-                            <td>None</td>
+                            <td>MATH101</td>
                             <td>
                                 <button type="button" class="edit"><svg class="ico" viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg>Update</button>
                                 <button type="button" class="delete"><svg class="ico" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>Delete</button>
@@ -206,6 +207,30 @@
                             <td>2</td>
                             <td>Ms. Nadia Fouad</td>
                             <td>Wed 13:00 - 15:00</td>
+                            <td>None</td>
+                            <td>
+                                <button type="button" class="edit"><svg class="ico" viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg>Update</button>
+                                <button type="button" class="delete"><svg class="ico" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>Delete</button>
+                            </td>
+                        </tr>
+<tr>
+                            <td>CS401</td>
+                            <td>Software Engineering</td>
+                            <td>3</td>
+                            <td>Dr. Hala Samir</td>
+                            <td>Thu 13:00 - 16:00</td>
+                            <td>CS201</td>
+                            <td>
+                                <button type="button" class="edit"><svg class="ico" viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg>Update</button>
+                                <button type="button" class="delete"><svg class="ico" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>Delete</button>
+                            </td>
+                        </tr>
+<tr>
+                            <td>CS101</td>
+                            <td>Introduction to Programming</td>
+                            <td>3</td>
+                            <td>Dr. Omar Tarek</td>
+                            <td>Sun/Tue 09:00 - 10:30</td>
                             <td>None</td>
                             <td>
                                 <button type="button" class="edit"><svg class="ico" viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg>Update</button>
@@ -261,6 +286,20 @@
                                 <td>20</td>
                                 <td>0</td>
                                 <td><input type="number" name="c5" value="50"></td>
+                            </tr>
+<tr>
+                                <td>CS401</td>
+                                <td>35</td>
+                                <td>22</td>
+                                <td>0</td>
+                                <td><input type="number" name="c6" value="35"></td>
+                            </tr>
+<tr>
+                                <td>CS101</td>
+                                <td>40</td>
+                                <td>35</td>
+                                <td>0</td>
+                                <td><input type="number" name="c7" value="40"></td>
                             </tr>
                             <tr>
                                 <td class="plain" colspan="5">

@@ -5,8 +5,8 @@
         <title>Course List</title>
         <link rel="stylesheet" href="hoda.css">
         <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="cart.css">
-    </head>
+        <link rel="stylesheet" href="responsive.css">
+            </head>
     <body>
 
         <!-- Page card (white box in the middle) -->
@@ -33,6 +33,7 @@
       <nav aria-label="Primary Navigation" class="nav-links">
         <a href="index.html" class="nav-link active">Home</a>
         <a href="course-list.html" class="nav-link">Course List</a>
+        <a href="course-details.html" class="nav-link">Course Details</a>
         <a href="student-dashboard.html" class="nav-link">Student Dashboard</a>
         <a href="admin.html" class="nav-link">Admin</a>
       </nav>
@@ -131,64 +132,65 @@
                             <th>Code</th>
                             <th>Course Name</th>
                             <th>Seats Left</th>
-                            <th>Price</th>
+                            
                             <th>Details</th>
+                            <th>Register</th>
                         </tr>
                         <tr data-dept="Computer Science" data-cr="3">
                             <td>CS230</td>
                             <td>Web Programming</td>
                             <td>15 of 35</td>
-                            <td>3600 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#CS230">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="CS230" data-name="Web Programming" data-cr="3" data-time="Mon/Wed 10:30 - 12:00" data-seats="15">Register</button></td>
                         </tr>
                         <tr data-dept="Computer Science" data-cr="3">
                             <td>CS301</td>
                             <td>Database Systems</td>
                             <td>0 of 30</td>
-                            <td>3000 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#CS301">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="CS301" data-name="Database Systems" data-cr="3" data-time="Sun/Tue 12:00 - 13:30" data-seats="0">Register</button></td>
                         </tr>
                         <tr data-dept="Computer Science" data-cr="3">
                             <td>CS401</td>
                             <td>Software Engineering</td>
                             <td>13 of 35</td>
-                            <td>900 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#CS401">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="CS401" data-name="Software Engineering" data-cr="3" data-time="Thu 13:00 - 16:00" data-seats="13">Register</button></td>
                         </tr>
                         <tr data-dept="Mathematics" data-cr="3">
                             <td>MATH201</td>
                             <td>Discrete Mathematics</td>
                             <td>10 of 40</td>
-                            <td>2700 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#MATH201">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="MATH201" data-name="Discrete Mathematics" data-cr="3" data-time="Mon/Wed 10:30 - 12:00" data-seats="10">Register</button></td>
                         </tr>
                         <tr data-dept="Information Systems" data-cr="3">
                             <td>IS210</td>
                             <td>Systems Analysis and Design</td>
                             <td>15 of 40</td>
-                            <td>3500 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#IS210">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="IS210" data-name="Systems Analysis and Design" data-cr="3" data-time="Thu 09:00 - 12:00" data-seats="15">Register</button></td>
                         </tr>
                         <tr data-dept="Languages" data-cr="2">
                             <td>ENG101</td>
                             <td>English Writing</td>
                             <td>30 of 50</td>
-                            <td>4000 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#ENG101">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="ENG101" data-name="English Writing" data-cr="2" data-time="Wed 13:00 - 15:00" data-seats="30">Register</button></td>
                         </tr>
                         <tr data-dept="Computer Science" data-cr="3">
                             <td>CS101</td>
                             <td>Introduction to Programming</td>
                             <td>5 of 40</td>
-                            <td>2500 EGP <button type="button">Pay</button></td>
                             <td><a href="course-details.html#CS101">View</a></td>
+                            <td><button type="button" class="reg-btn" data-code="CS101" data-name="Introduction to Programming" data-cr="3" data-time="Sun/Tue 09:00 - 10:30" data-seats="5">Register</button></td>
                         </tr>
                     </tbody></table>
                 </td>
             </tr>
         </tbody></table>
         <script src="script.js"></script>
-        <script src="cart.js"></script>
+        <script src="register-course.js"></script>
     
 
 </body></html>

@@ -5,6 +5,7 @@
         <title>My Schedule</title>
         <link rel="stylesheet" href="hoda.css">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="responsive.css">
     </head>
     <body>
 
@@ -32,6 +33,7 @@
       <nav aria-label="Primary Navigation" class="nav-links">
         <a href="index.html" class="nav-link active">Home</a>
         <a href="course-list.html" class="nav-link">Course List</a>
+        <a href="course-details.html" class="nav-link">Course Details</a>
         <a href="student-dashboard.html" class="nav-link">Student Dashboard</a>
         <a href="admin.html" class="nav-link">Admin</a>
       </nav>
@@ -80,7 +82,7 @@
 
                     <!-- Registered Courses -->
                     <h3>Registered Courses</h3>
-                    <table>
+                    <table id="registeredTable">
                         <tbody><tr>
                             <th>Code</th>
                             <th>Course Name</th>
@@ -130,12 +132,8 @@
                             <td>Database Systems</td>
                             <td>3</td>
                             <td>Sun/Tue 12:00 - 13:30</td>
-                            <td class="bad">Waitlist (No. 5)</td>
-                            <td>
-                                <form action="my-schedule.html" method="get">
-                                    <button type="submit">Leave Waitlist</button>
-                                </form>
-                            </td>
+                            <td class="bad">Waitlist (No. 4)</td>
+                            <td>-</td>
                         </tr>
                     </tbody></table>
 
@@ -186,6 +184,7 @@
             </tr>
         </tbody></table>
     <script src="script.js"></script>
+    <script src="register-course.js"></script>
     
 
 </body></html>

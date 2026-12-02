@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Register Student Account</title>
+        <link rel="stylesheet" href="hoda.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="responsive.css">
+            </head>
+    <body>
+
+        <!-- Page card (white box in the middle) -->
+        <!-- Top bar (same on every page) -->
+         <header class="navbar">
+    <div class="container nav-container">
+      <!-- Pure CSS Mobile Toggle Checkbox -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu" />
+
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Study<span class="text-primary">Pulse</span></span>
+          <span class="brand-tagline">Course Details Hub</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="course-list.html" class="nav-link">Course List</a>
+        <a href="course-details.html" class="nav-link">Course Details</a>
+        <a href="student-dashboard.html" class="nav-link">Student Dashboard</a>
+        <a href="admin.html" class="nav-link">Admin</a>
+      </nav>
+
+      <!-- Right CTA + Pure CSS Mobile Label Button -->
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-primary btn-nav-login">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+            <polyline points="10 17 15 12 10 7" />
+            <line x1="15" y1="12" x2="3" y2="12" />
+          </svg>
+          Login
+        </a>
+
+        <label for="menu-toggle" class="hamburger-btn" aria-label="Open Navigation Menu">
+          <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </label>
+      </div>
+
+      <!-- Mobile Dropdown Navigation (Controlled via CSS :checked) -->
+      <div class="mobile-menu">
+        <a href="index.html" class="mobile-link active">Home</a>
+        <a href="course-list.html" class="mobile-link">Course List</a>
+        <a href="course-details.html" class="mobile-link">Course Details</a>
+        <a href="student-dashboard.html" class="mobile-link">Student Dashboard</a>
+        <a href="admin.html" class="mobile-link">Admin</a>
+        <a href="login.html" class="btn btn-primary mobile-login-btn">Login to Portal</a>
+      </div>
+    </div>
+  </header>
+
+        <table class="outer">
+            <tbody><tr>
+                <td class="page">
+
+                    <h2>Register Student Account</h2>
+
+                    <form action="login.html" method="get">
+                        <table class="info">
+                            <tbody>
+                            <tr><td class="label">Full Name</td><td><input type="text" name="full_name" placeholder="e.g. Ahmed Hassan" required></td></tr>
+                            <tr><td class="label">Student ID</td><td><input type="text" name="student_id" placeholder="e.g. 212500366" required></td></tr>
+                            <tr><td class="label">Academic Email</td><td><input type="email" name="email" placeholder="student@studypulse.edu" required></td></tr>
+                            <tr><td class="label">Department</td><td>
+                                <select name="dept">
+                                    <option>Computer Science</option>
+                                    <option>Information Systems</option>
+                                    <option>Mathematics</option>
+                                    <option>Languages</option>
+                                </select></td></tr>
+                            <tr><td class="label">Password</td><td><input type="password" name="password" placeholder="At least 8 characters" minlength="8" required></td></tr>
+                            <tr><td class="label">Confirm Password</td><td><input type="password" name="confirm" required></td></tr>
+                            <tr><td class="plain" colspan="2"><button type="submit">Create Account</button> <a href="login.html">Already registered? Sign in</a></td></tr>
+                        </tbody></table>
+                    </form>
+
+                </td>
+            </tr>
+        </tbody></table>
+        <script src="script.js"></script>
+    </body>
+</html>

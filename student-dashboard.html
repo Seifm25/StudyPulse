@@ -5,6 +5,7 @@
         <title>Student Dashboard</title>
         <link rel="stylesheet" href="hoda.css">
         <link rel="stylesheet" href="style.css"> 
+        <link rel="stylesheet" href="responsive.css">
     </head>
     <body>
 
@@ -64,6 +65,7 @@
       <div class="mobile-menu">
         <a href="index.html" class="mobile-link active">Home</a>
         <a href="course-list.html" class="mobile-link">Course List</a>
+        <a href="course-details.html" class="mobile-link">Course Details</a>
         <a href="student-dashboard.html" class="mobile-link">Student Dashboard</a>
         <a href="admin.html" class="mobile-link">Admin</a>
         <a href="login.html" class="btn btn-primary mobile-login-btn">Login to Portal</a>
@@ -89,17 +91,17 @@
                 <div class="panel">
                     <h2>📊 Credit Hours</h2>
                     <div class="cards">
-                        <div class="box blue"><span>📖</span><b>8 hours</b>Registered Credits</div>
+                        <div class="box blue"><span>📖</span><b id="dashReg">8 hours</b>Registered Credits</div>
                         <div class="box purple"><span>🏆</span><b>18 hours</b>Maximum Allowed</div>
-                        <div class="box green"><span>🕒</span><b>10 hours</b>Remaining</div>
-                        <div class="box yellow"><span>✅</span><b>Within the limit</b>Status</div>
+                        <div class="box green"><span>🕒</span><b id="dashRem">10 hours</b>Remaining</div>
+                        <div class="box yellow"><span>✅</span><b id="dashStat">Within the limit</b>Status</div>
                     </div>
                 </div>
 
                 <!-- Notifications and Status Alerts -->
                 <div class="panel">
                     <h2>🔔 Notifications and Status Alerts</h2>
-                    <table class="alerts">
+                    <table class="alerts" id="alertsTable">
                         <tbody><tr>
                             <th>Date</th>
                             <th>Course</th>
@@ -116,7 +118,7 @@
                             <td>19 Nov 2026</td>
                             <td>CS301</td>
                             <td><span class="pill wait">Waitlisted</span></td>
-                            <td>The course is full. You are number 5 on the waitlist.</td>
+                            <td>The course is full. You are number 4 on the waitlist.</td>
                         </tr>
                         <tr>
                             <td>18 Nov 2026</td>
@@ -148,6 +150,7 @@
                     <h2>⚡ Quick Actions</h2>
                     <a class="action main-action" href="course-list.html">+ Register for Courses</a>
                     <a class="action" href="my-schedule.html">📅 View My Schedule</a>
+                    <a class="action" href="login.html" onclick="try{var u=JSON.parse(localStorage.getItem('sp_users'))||{};delete u.student;if(u.last==='student')delete u.last;localStorage.setItem('sp_users',JSON.stringify(u))}catch(e){}">🚪 Logout</a>
                 </div>
 
                 <!-- Upcoming Schedule -->
@@ -177,6 +180,7 @@
 
         <script src="script.js"></script>
         <script src="session.js"></script>
+        <script src="register-course.js"></script>
     
 
 </body></html>
