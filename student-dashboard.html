@@ -150,7 +150,7 @@
                     <h2>⚡ Quick Actions</h2>
                     <a class="action main-action" href="course-list.html">+ Register for Courses</a>
                     <a class="action" href="my-schedule.html">📅 View My Schedule</a>
-                    <a class="action" href="login.html" onclick="try{var u=JSON.parse(localStorage.getItem('sp_users'))||{};delete u.student;if(u.last==='student')delete u.last;localStorage.setItem('sp_users',JSON.stringify(u))}catch(e){}">🚪 Logout</a>
+                    <a class="action" id="logout-btn" href="login.html">🚪 Logout</a>
                 </div>
 
                 <!-- Upcoming Schedule -->
@@ -181,6 +181,7 @@
         <script src="script.js"></script>
         <script src="session.js"></script>
         <script src="register-course.js"></script>
+        <script src="student-info.js"></script>
     
 
 </body></html>

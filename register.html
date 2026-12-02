@@ -80,11 +80,11 @@
 
                     <h2>Register Student Account</h2>
 
-                    <form action="login.html" method="get">
+                    <form id="registerForm" data-role="student" action="login.html" method="get">
                         <table class="info">
                             <tbody>
                             <tr><td class="label">Full Name</td><td><input type="text" name="full_name" placeholder="e.g. Ahmed Hassan" required></td></tr>
-                            <tr><td class="label">Student ID</td><td><input type="text" name="student_id" placeholder="e.g. 212500366" required></td></tr>
+                            <tr><td class="label">Student ID</td><td><input type="text" name="id" placeholder="e.g. 212500500" required></td></tr>
                             <tr><td class="label">Academic Email</td><td><input type="email" name="email" placeholder="student@studypulse.edu" required></td></tr>
                             <tr><td class="label">Department</td><td>
                                 <select name="dept">
@@ -103,5 +103,6 @@
             </tr>
         </tbody></table>
         <script src="script.js"></script>
+        <script src="accounts.js"></script>
     </body>
 </html>
