@@ -14,6 +14,7 @@
     }
     return m;
   }
+  // بتدور ع حساب
   function find(role, who) {
     var list = readJ(AK)[role] || [];
     who = who.trim().toLowerCase();

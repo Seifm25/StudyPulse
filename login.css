@@ -217,7 +217,7 @@ body:has(.lamp-checkbox:checked)::after {
   color: var(--icon-fg);
   transition: background 0.35s ease, color 0.35s ease, transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-
+/* عشان الباب  لما يتحرك  */
 .home-icon svg {
   width: 18px;
   height: 18px;
@@ -225,13 +225,16 @@ body:has(.lamp-checkbox:checked)::after {
 }
 
 .home-icon .door {
+   /* بياخد لون الايقونه */
   fill: currentColor;
   stroke: none;
+/* الدوران بتاع الباب شمال لما اقف عليه */
   transform-box: fill-box;
   transform-origin: left center;
+
   transition: transform 0.5s cubic-bezier(0.3, 1.25, 0.4, 1);
 }
-
+/* النور جوه البيت  */
 .home-icon .room {
   fill: #FDE68A;
   stroke: none;
@@ -256,7 +259,7 @@ body:has(.lamp-checkbox:checked)::after {
 .back-link:focus-visible .room {
   opacity: 1;
 }
-
+/* كدا بقي جزء اللمبه */
 .stage {
   flex: 1;
   width: 100%;
@@ -427,7 +430,7 @@ body:has(.lamp-checkbox:checked)::after {
     box-shadow: 0 0 0 16px rgba(56, 189, 248, 0), 0 4px 10px rgba(14, 165, 233, 0.4);
   }
 }
-
+/* ده جزء الشعاع اللي عامل زي النبط */
 .lamp-checkbox:not(:checked) ~ .stage .cord-knob {
   animation: knobPulse 2.4s ease-out infinite;
 }
@@ -469,12 +472,14 @@ body:has(.lamp-checkbox:checked)::after {
   display: none;
 }
 
+
 /* Keyboard access: Tab to the lamp, press Space */
 .lamp-checkbox:focus-visible ~ .stage .lamp-container {
   outline: 2px solid var(--sky-300);
   outline-offset: 8px;
   border-radius: 1.25rem;
 }
+/* لحد هنا واللمبه مقفولة */
 
 /*  LOGIN CARD  */
 .login-card {
@@ -553,7 +558,7 @@ body:has(.lamp-checkbox:checked)::after {
   user-select: none;
   transition: all 0.25s ease;
 }
-
+/* السطر الجاي لما ادوس ع كلمه ادمن */
 .role-tab:hover {
   color: var(--slate-900);
 }
@@ -570,7 +575,7 @@ body:has(.lamp-checkbox:checked)::after {
   color: #FFFFFF;
   box-shadow: 0 3px 10px -2px rgba(15, 23, 42, 0.25);
 }
-
+/* تبديل بين الفورمين من غير جافا */
 .form-student,
 .form-admin {
   display: none;
@@ -583,6 +588,8 @@ body:has(.lamp-checkbox:checked)::after {
 #role-admin:checked ~ .form-admin {
   display: flex;
 }
+/* تبديل بين الفورمين من غير جافا */
+
 
 /*  FORM ELEMENTS  */
 .login-form {

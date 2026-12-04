@@ -23,8 +23,11 @@
 
   function nameFrom(value, role) {
     var v = value.trim();
+    // ناخد الاسم اللي قبل @
     if (v.indexOf('@') > 0) return pretty(v.split('@')[0]);
+    // لو كتب اسم الطال اخده
     if (STUDENTS[v]) return STUDENTS[v];
+    // لو كله ارقام وهو ادمن بكتب ستاف بعدها الارقام ولو طالب بكتب استيودينت وبعدها الرقم
     if (/^\d+$/.test(v)) return (role === 'admin' ? 'Staff ' : 'Student ') + v;
     return pretty(v);
   }
