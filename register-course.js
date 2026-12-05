@@ -1,3 +1,4 @@
+//  course list , my schedule , student dashboardالملف دع بتاع 3 صفحات هما 
 (function () {
   var KEY = 'studypulse_registered';
   var BASE = [
@@ -9,6 +10,7 @@
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
   function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); }
   function daysOf(t) { return t.split(' ')[0].split('/'); }
+  // بتحول المعاد لدقايق
   function rangeOf(t) { var m = t.match(/(\d+):(\d+)\s*-\s*(\d+):(\d+)/); return [m[1] * 60 + +m[2], m[3] * 60 + +m[4]]; }
   function clash(a, b) {
     var d = daysOf(a).filter(function (x) { return daysOf(b).indexOf(x) > -1; });
